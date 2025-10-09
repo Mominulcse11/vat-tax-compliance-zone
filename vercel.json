@@ -1,0 +1,7 @@
+{
+  "routes": [
+    { "src": "^/index\\.html$", "status": 307, "headers": { "Location": "/" } },
+    { "handle": "filesystem" },
+    { "src": "/(.*)", "dest": "https://vat-tax-compliance-zone-ilwv8pkbk.vercel.app/$1" }
+  ]
+}
